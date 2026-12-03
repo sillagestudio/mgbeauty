@@ -1,4 +1,6 @@
 /* Photos du shooting */
+.frame{padding:0}
+.frame::before{display:none}
 .frame img{background:var(--sand)}
 .magda .portrait img{object-position:50% 30%;background:var(--sand)}
 .gal{padding:0 0 120px;background:var(--sand)}
