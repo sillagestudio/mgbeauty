@@ -1,0 +1,1 @@
+{"name":"mgbeauty-demo","private":true,"type":"module","scripts":{"build":"node patch.mjs"}}
